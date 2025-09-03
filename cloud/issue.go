@@ -524,7 +524,7 @@ type SearchOptions struct {
 	// MaxResults: The maximum number of projects to return per page. Default: 50.
 	MaxResults int `url:"maxResults,omitempty"`
 	// ReconcileIssues: Strong consistency issue ids to be reconciled with search results. Accepts max 50 ids
-	econcileIssues []int `url:"reconcileIssues,omitempty"`
+	ReconcileIssues []int `url:"reconcileIssues,omitempty"`
 	// JQL: A JQL query string to filter the results on. See https://confluence.atlassian.com/x/egORLQ for more details about JQL.
 	JQL string `url:"jql,omitempty"`
 	// NextPageToken: The token for a page to fetch that is not the first page. The first page has a nextPageToken of null. Use the nextPageToken to fetch the next page of issues.
