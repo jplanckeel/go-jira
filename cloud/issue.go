@@ -115,9 +115,9 @@ type IssueFields struct {
 	Watches                       *Watches          `json:"watches,omitempty" structs:"watches,omitempty"`
 	Assignee                      *User             `json:"assignee,omitempty" structs:"assignee,omitempty"`
 	Updated                       Time              `json:"updated,omitempty" structs:"updated,omitempty"`
-	Description                   string            `json:"description,omitempty" structs:"description,omitempty"`
+	Description                   string            `json:"description,omitempty"`
 	Summary                       string            `json:"summary,omitempty" structs:"summary,omitempty"`
-	Creator                       *User             `json:"creator,omitempty" structs:"creator,omitempty"`
+	Creator                       *User             `json:"creator,omitempty" structs:"creator,omitecmpty"`
 	Reporter                      *User             `json:"reporter,omitempty" structs:"reporter,omitempty"`
 	Components                    []*Component      `json:"components,omitempty" structs:"components,omitempty"`
 	Status                        *Status           `json:"status,omitempty" structs:"status,omitempty"`
