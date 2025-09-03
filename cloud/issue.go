@@ -103,34 +103,34 @@ type IssueFields struct {
 	//      * "workratio": -1,
 	//      * "lastViewed": null,
 	//      * "environment": null,
-	Expand                        string            `json:"expand,omitempty" structs:"expand,omitempty"`
-	Type                          IssueType         `json:"issuetype,omitempty" structs:"issuetype,omitempty"`
-	Project                       Project           `json:"project,omitempty" structs:"project,omitempty"`
-	Environment                   string            `json:"environment,omitempty" structs:"environment,omitempty"`
-	Resolution                    *Resolution       `json:"resolution,omitempty" structs:"resolution,omitempty"`
-	Priority                      *Priority         `json:"priority,omitempty" structs:"priority,omitempty"`
-	Resolutiondate                Time              `json:"resolutiondate,omitempty" structs:"resolutiondate,omitempty"`
-	Created                       Time              `json:"created,omitempty" structs:"created,omitempty"`
-	Duedate                       Date              `json:"duedate,omitempty" structs:"duedate,omitempty"`
-	Watches                       *Watches          `json:"watches,omitempty" structs:"watches,omitempty"`
-	Assignee                      *User             `json:"assignee,omitempty" structs:"assignee,omitempty"`
-	Updated                       Time              `json:"updated,omitempty" structs:"updated,omitempty"`
+	Expand         string      `json:"expand,omitempty" structs:"expand,omitempty"`
+	Type           IssueType   `json:"issuetype,omitempty" structs:"issuetype,omitempty"`
+	Project        Project     `json:"project,omitempty" structs:"project,omitempty"`
+	Environment    string      `json:"environment,omitempty" structs:"environment,omitempty"`
+	Resolution     *Resolution `json:"resolution,omitempty" structs:"resolution,omitempty"`
+	Priority       *Priority   `json:"priority,omitempty" structs:"priority,omitempty"`
+	Resolutiondate Time        `json:"resolutiondate,omitempty" structs:"resolutiondate,omitempty"`
+	Created        Time        `json:"created,omitempty" structs:"created,omitempty"`
+	Duedate        Date        `json:"duedate,omitempty" structs:"duedate,omitempty"`
+	Watches        *Watches    `json:"watches,omitempty" structs:"watches,omitempty"`
+	Assignee       *User       `json:"assignee,omitempty" structs:"assignee,omitempty"`
+	Updated        Time        `json:"updated,omitempty" structs:"updated,omitempty"`
 	//Description                   string            `json:"description,omitempty"`
-	Summary                       string            `json:"summary,omitempty" structs:"summary,omitempty"`
-	Creator                       *User             `json:"creator,omitempty" structs:"creator,omitecmpty"`
-	Reporter                      *User             `json:"reporter,omitempty" structs:"reporter,omitempty"`
-	Components                    []*Component      `json:"components,omitempty" structs:"components,omitempty"`
-	Status                        *Status           `json:"status,omitempty" structs:"status,omitempty"`
-	StatusCategoryChangeDate      Time              `json:"statuscategorychangedate,omitempty" structs:"statuscategorychangedate,omitempty"`
-	Progress                      *Progress         `json:"progress,omitempty" structs:"progress,omitempty"`
-	AggregateProgress             *Progress         `json:"aggregateprogress,omitempty" structs:"aggregateprogress,omitempty"`
-	TimeTracking                  *TimeTracking     `json:"timetracking,omitempty" structs:"timetracking,omitempty"`
-	TimeSpent                     int               `json:"timespent,omitempty" structs:"timespent,omitempty"`
-	TimeEstimate                  int               `json:"timeestimate,omitempty" structs:"timeestimate,omitempty"`
-	TimeOriginalEstimate          int               `json:"timeoriginalestimate,omitempty" structs:"timeoriginalestimate,omitempty"`
-	Worklog                       *Worklog          `json:"worklog,omitempty" structs:"worklog,omitempty"`
-	IssueLinks                    []*IssueLink      `json:"issuelinks,omitempty" structs:"issuelinks,omitempty"`
-	Comments                      *Comments         `json:"comment,omitempty" structs:"comment,omitempty"`
+	Summary                  string        `json:"summary,omitempty" structs:"summary,omitempty"`
+	Creator                  *User         `json:"creator,omitempty" structs:"creator,omitecmpty"`
+	Reporter                 *User         `json:"reporter,omitempty" structs:"reporter,omitempty"`
+	Components               []*Component  `json:"components,omitempty" structs:"components,omitempty"`
+	Status                   *Status       `json:"status,omitempty" structs:"status,omitempty"`
+	StatusCategoryChangeDate Time          `json:"statuscategorychangedate,omitempty" structs:"statuscategorychangedate,omitempty"`
+	Progress                 *Progress     `json:"progress,omitempty" structs:"progress,omitempty"`
+	AggregateProgress        *Progress     `json:"aggregateprogress,omitempty" structs:"aggregateprogress,omitempty"`
+	TimeTracking             *TimeTracking `json:"timetracking,omitempty" structs:"timetracking,omitempty"`
+	TimeSpent                int           `json:"timespent,omitempty" structs:"timespent,omitempty"`
+	TimeEstimate             int           `json:"timeestimate,omitempty" structs:"timeestimate,omitempty"`
+	TimeOriginalEstimate     int           `json:"timeoriginalestimate,omitempty" structs:"timeoriginalestimate,omitempty"`
+	Worklog                  *Worklog      `json:"worklog,omitempty" structs:"worklog,omitempty"`
+	IssueLinks               []*IssueLink  `json:"issuelinks,omitempty" structs:"issuelinks,omitempty"`
+	//Comments                      *Comments         `json:"comment,omitempty" structs:"comment,omitempty"`
 	FixVersions                   []*FixVersion     `json:"fixVersions,omitempty" structs:"fixVersions,omitempty"`
 	AffectsVersions               []*AffectsVersion `json:"versions,omitempty" structs:"versions,omitempty"`
 	Labels                        []string          `json:"labels,omitempty" structs:"labels,omitempty"`
@@ -1104,8 +1104,8 @@ func (s *IssueService) Search(ctx context.Context, jql string, options *SearchOp
 func (s *IssueService) SearchPages(ctx context.Context, jql string, options *SearchOptions, f func(Issue) error) error {
 	if options == nil {
 		options = &SearchOptions{
-			NextPageToken:    "",
-			MaxResults: 50,
+			NextPageToken: "",
+			MaxResults:    50,
 		}
 	}
 
@@ -1126,7 +1126,7 @@ func (s *IssueService) SearchPages(ctx context.Context, jql string, options *Sea
 		for _, issue := range issues {
 			err = f(issue)
 			if err != nil {
-	
+
 				return err
 			}
 		}
