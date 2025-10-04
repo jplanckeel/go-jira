@@ -6,7 +6,7 @@ import (
 	"io"
 	"strings"
 
-	jira "github.com/jenish-jain/go-jira/v3/onpremise"
+	jira "github.com/jplanckeel/go-jira/v3/onpremise"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-module github.com/jenish-jain/go-jira/v3
+module github.com/jplanckeel/go-jira/v3
 
 go 1.21
 

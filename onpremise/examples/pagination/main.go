@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	jira "github.com/jenish-jain/go-jira/v3/onpremise"
+	jira "github.com/jplanckeel/go-jira/v3/onpremise"
 )
 
 // GetAllIssues will implement pagination of api and get all the issues.

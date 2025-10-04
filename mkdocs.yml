@@ -1,5 +1,5 @@
 site_name: go-jira - Go client library for Atlassian Jira
-repo_url: https://github.com/jenish-jain/go-jira
+repo_url: https://github.com/jplanckeel/go-jira
 theme:
   name: material
   language: en
@@ -12,8 +12,8 @@ extra:
 #    provider: mike
   social:
     - icon: fontawesome/brands/twitter 
-      link: https://twitter.com/jenish-jain
+      link: https://twitter.com/jplanckeel
       name: Andy Grunwald on Twitter
     - icon: fontawesome/brands/github
-      link: https://github.com/jenish-jain/go-jira
+      link: https://github.com/jplanckeel/go-jira
       

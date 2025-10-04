@@ -6,7 +6,7 @@ import (
 	"io"
 	"strings"
 
-	jira "github.com/jenish-jain/go-jira/v3/cloud"
+	jira "github.com/jplanckeel/go-jira/v3/cloud"
 )
 
 func main() {
